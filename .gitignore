@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Model saves & logs
+saves/
+logs/
+*.npz
+*.dat
+*.zip
+
+# Data
+*.csv
+data/
+
+# OS
+.DS_Store
